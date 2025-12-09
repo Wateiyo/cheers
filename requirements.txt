@@ -1,0 +1,10 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+PyPDF2==3.0.1
+PyMuPDF==1.23.8
+Pillow==10.0.1
+reportlab==4.0.4
+python-dotenv==1.0.0
+squareup==21.0.0.20230816
+Werkzeug==2.3.7
+gunicorn==21.2.0
